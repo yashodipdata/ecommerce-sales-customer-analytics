@@ -1,4 +1,7 @@
 
+-- =====================================================
+-- 1. DATABASE AND TABLE SETUP
+-- =====================================================
 CREATE DATABASE ecommerce_project;
 
 USE ecommerce_project;
@@ -20,6 +23,9 @@ CREATE TABLE ecommerce_sales (
     Payment_Mode VARCHAR(50)
 );
 
+-- =====================================================
+-- 2. DATA QUALITY CHECKS AND DEDUPLICATION
+-- =====================================================
 select count(*) from ecommerce_sales;
 select count(distinct order_id) from ecommerce_sales;
 SELECT COUNT(*) AS blank_order_ids
@@ -44,12 +50,11 @@ SELECT DISTINCT *
 FROM ecommerce_sales;
 SELECT COUNT(*) AS total_rows
 FROM ecommerce_sales_clean;
-CREATE TABLE ecommerce_sales_clean AS
-SELECT DISTINCT *
-FROM ecommerce_sales;
-SELECT COUNT(*) AS total_rows
-FROM ecommerce_sales_clean;
 
+
+-- =====================================================
+-- 3. SALES, PRODUCT, CUSTOMER AND REGIONAL ANALYSIS
+-- =====================================================
 select product, sum(sales) as maximum_sales from ecommerce_sales_clean group by product order by sum(sales) desc limit 1;
 
 select category, sum(profit) as total_profit from ecommerce_sales_clean group by category order by sum(profit) desc limit 1;
@@ -80,6 +85,9 @@ FROM ecommerce_sales_clean
 GROUP BY Product
 ORDER BY profit_margin;
 
+-- =====================================================
+-- 4. WINDOW FUNCTIONS AND PERIOD-OVER-PERIOD ANALYSIS
+-- =====================================================
 SELECT
     month,
     total_sales,
@@ -123,7 +131,7 @@ select product, sum(profit) as profit from ecommerce_sales_clean group by produc
 
 select product, sum(profit) as profit from ecommerce_sales_clean group by product having sum(profit) < 0;
 
--- Find the top 5 customers by sales in each region
+-- Find the top 5 customers by sales in each region using a CTE and DENSE_RANK()
 WITH customer_sales AS (
     SELECT
         Customer_ID,
