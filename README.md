@@ -60,9 +60,12 @@ The main objectives of this project are to:
 
 ## 📁 Project Files
 
-- `Ecommerce_Sales_Customer_Analytics_Python.ipynb` — Python EDA notebook
+- [`sql_sales.sql`](sql_sales.sql) — SQL queries for data validation and sales, customer, product, and regional analysis
+- [`Ecommerce_Sales_Customer_Analytics_Python.ipynb`](Ecommerce_Sales_Customer_Analytics_Python.ipynb) — Python EDA notebook
+- [`Ecommerce_Sales_Customer_Analytics.pbix`](Ecommerce_Sales_Customer_Analytics.pbix) — Power BI dashboard file (download and open in Power BI Desktop)
+- [`PowerBi_Dashboard.png.png`](PowerBi_Dashboard.png.png) — Power BI dashboard preview image
 - `README.md` — Project documentation
-- 
+
 
 ## 📈 Analysis Areas
 
