@@ -4,7 +4,7 @@
 
 This project analyzes e-commerce sales data to understand sales performance, profitability, customer behavior, product performance, regional performance, and payment preferences.
 
-The analysis was performed using Python and Pandas, with visualizations created using Matplotlib.
+The analysis was performed using  SQL, Excel, Power BI and Python.
 
 ## 🎯 Business Objectives
 
@@ -22,10 +22,10 @@ The main objectives of this project are to:
 
 ## 🛠️ Tools & Technologies
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
+- power bi 
+- sql
+- excel
+- python
 - Google Colab
 - GitHub
 
@@ -62,6 +62,7 @@ The main objectives of this project are to:
 
 - `Ecommerce_Sales_Customer_Analytics_Python.ipynb` — Python EDA notebook
 - `README.md` — Project documentation
+- 
 
 ## 📈 Analysis Areas
 
