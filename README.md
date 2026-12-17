@@ -6,7 +6,7 @@ An end-to-end data analytics project analyzing **10,000 e-commerce orders** to u
 
 The interactive Power BI dashboard brings the project's key performance indicators and business analysis together.
 
-![Power BI Dashboard](PowerBi_Dashboard.png.png)
+![Power BI Dashboard](PowerBI_Dashboard.png)
 
 **Dashboard features**
 - KPI cards: Total Sales, Total Profit, Total Orders, Total Customers, Average Order Value, and Profit Margin.
@@ -46,7 +46,7 @@ The objective is to turn transaction-level e-commerce data into actionable busin
 - [sql_sales.sql](sql_sales.sql) — SQL table setup, data checks, deduplication, and analysis queries.
 - [Ecommerce_Sales_Customer_Analytics_Python.ipynb](Ecommerce_Sales_Customer_Analytics_Python.ipynb) — Python exploratory data analysis notebook.
 - [Ecommerce_Sales_Customer_Analytics.pbix](Ecommerce_Sales_Customer_Analytics.pbix) — Power BI report file; download and open with Power BI Desktop.
-- [PowerBi_Dashboard.png.png](PowerBi_Dashboard.png.png) — dashboard preview image.
+- [PowerBI_Dashboard.png](PowerBI_Dashboard.png) — dashboard preview image.
 - [README.md](README.md) — project documentation.
 
 ## 🧹 Data Cleaning & Reproducibility
@@ -112,6 +112,6 @@ The notebook references `ecommerce_sales_cleaned2.csv`, but that file is not cur
 ## 👤 Author
 
 **Yashodip Patil**  
- aspiring Data Analyst | BCA Graduate
+Aspiring Data Analyst | BCA Graduate
 
 Skills: SQL | Excel | Power BI | Python
